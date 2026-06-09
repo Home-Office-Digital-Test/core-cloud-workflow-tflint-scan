@@ -335,3 +335,4 @@ This removes all test fixtures and example IaC from SonarQube analysis, ensuring
 | `tflint.yaml`       | Reusable workflow                                     | ❌ No                |
 
 This setup ensures clean SAST results without blocking PRs due to intentionally invalid IaC.
+
